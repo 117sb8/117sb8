@@ -4,13 +4,15 @@
 
 ## 🔧 [鱼小盒](https://xyttvtw.cn) — 免费在线工具箱
 
-39 个工具 + 11 篇教程，全部浏览器本地运行：不上传数据、无需登录。
+43 个工具 + 11 篇教程，全部浏览器本地运行：不上传数据、无需登录。
 
 **数据处理**：[JSON](https://xyttvtw.cn/tools/json.html) · [Base64](https://xyttvtw.cn/tools/base64.html) · [Regex](https://xyttvtw.cn/tools/regex.html) · [JWT](https://xyttvtw.cn/tools/jwt.html) · [Hash](https://xyttvtw.cn/tools/hash.html)
 
+**转码**：[图片格式](https://xyttvtw.cn/tools/image-format.html) · [乱码修复](https://xyttvtw.cn/tools/text-encoding.html) · [文件转 Base64](https://xyttvtw.cn/tools/file-base64.html) · [音频转码](https://xyttvtw.cn/tools/audio-convert.html)
+
 **图片音视频**：[图片压缩](https://xyttvtw.cn/tools/image-compress.html) · [图片转 Base64](https://xyttvtw.cn/tools/image-base64.html) · [视频转音频](https://xyttvtw.cn/tools/video-to-audio.html)
 
-**转换类**：[单位](https://xyttvtw.cn/tools/unit.html) · [颜色](https://xyttvtw.cn/tools/color.html) · [时间戳](https://xyttvtw.cn/tools/timestamp.html) · [金额大写](https://xyttvtw.cn/tools/rmb.html) · [Cron](https://xyttvtw.cn/tools/cron.html)
+**转换类**：[单位](https://xyttvtw.cn/tools/unit.html) · [颜色](https://xyttvtw.cn/tools/color.html) · [时间戳](https://xyttvtw.cn/tools/timestamp.html) · [金额大写](https://xyttvtw.cn/tools/rmb.html)
 
 **🕵️ 编码加密 / ARG**：[二维码](https://xyttvtw.cn/tools/qrcode.html) · [摩斯](https://xyttvtw.cn/tools/morse.html) · [凯撒](https://xyttvtw.cn/tools/caesar.html) · [零宽字符](https://xyttvtw.cn/tools/zero-width.html)
 
@@ -20,6 +22,4 @@
 
 **颜色设计**：[对比度](https://xyttvtw.cn/tools/contrast.html) · [调色板](https://xyttvtw.cn/tools/palette.html)
 
-**教程**：[JSON 格式化](https://xyttvtw.cn/articles/json-format.html) · [正则](https://xyttvtw.cn/articles/regex-patterns.html) · [解密游戏](https://xyttvtw.cn/articles/arg-guide.html)
-
-➡️ [全部 39 个工具](https://xyttvtw.cn/)
+➡️ [全部 43 个工具](https://xyttvtw.cn/)
