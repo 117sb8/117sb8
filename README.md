@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**117sb8/117sb8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我是 117sb8，平时折腾些小工具。
 
-Here are some ideas to get you started:
+## 🔧 我在做的东西
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[鱼小盒](https://xyttvtw.cn)** — 免费在线小工具，全部在浏览器本地运行：不上传数据、无需登录、打开即用。
+
+- [JSON 格式化](https://xyttvtw.cn/tools/json.html)
+- [二维码生成](https://xyttvtw.cn/tools/qrcode.html)
+- [Base64 编解码](https://xyttvtw.cn/tools/base64.html)
+- [摩斯密码翻译](https://xyttvtw.cn/tools/morse.html)
+- [图片压缩](https://xyttvtw.cn/tools/image-compress.html)
+- [全部 18 个工具](https://xyttvtw.cn/)
